@@ -19,10 +19,10 @@
 - [x] Заполнить таблицу
 - [ ] Разбить работу на спринты
 - [x] Каждая команда ведет Trello board - **Github Project**
-- [ ] README.md:
-  - [ ] содержит список фич, которые были реализованы ([source](https://www.youtube.com/watch?v=O_1FkBJLZkY&t=953s))
-  - [ ] нужно добавить инструкцию по запуску приложения
-  - [ ] описание библиотек, фреймворков, технологий, которые были задействованы в процессе разработки приложения, их преимущества и недостатки
+- [x] README.md:
+  - [x] содержит список фич, которые были реализованы ([source](https://www.youtube.com/watch?v=O_1FkBJLZkY&t=953s))
+  - [x] нужно добавить инструкцию по запуску приложения
+  - [x] описание библиотек, фреймворков, технологий, которые были задействованы в процессе разработки приложения, их преимущества и недостатки
 
 ## Общие требования
 
@@ -62,7 +62,7 @@
 
 ## Первый спринт
 
-- [ ] Выбрать стек технологий
+- [x] Выбрать стек технологий
     - [x] Angular / **React** / Vue
     - [x] **Bootstrap**/Material UI/Ant design/etc
     - [x] css фреймворки, html и css препроцессоры (**SCSS**)
@@ -70,12 +70,12 @@
     - [x] графические движки: Threejs, Phaser, Pixi, Babylon
     - [x] рекомендуется использовать **TypeScript**
     - [x] рекомендуется создать и использовать бекенд: **nodejs** vs **express** ([source](https://www.youtube.com/watch?v=O_1FkBJLZkY&t=2012s))
-- [ ] получить [MVP](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82)
+- [x] получить [MVP](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82)
 
 ## Второй спринт
 
 ## Третий спринт
-- [ ] подготовить README.md
+- [x] подготовить README.md
 
 ## Четвёртый спринт
 - [x] демо-версия приложения размещается на `gh-pages`
@@ -83,13 +83,13 @@
 - [x] написать и выложить на [medium](https://medium.com/) статью о разработке приложения
     - [x] прикрепить к статье ссылку на видео на youtube
     - [ ] добавить changelog: , кто какие тикеты заимплементил ([source](https://www.youtube.com/watch?v=O_1FkBJLZkY&t=877s), [source](https://www.youtube.com/watch?v=O_1FkBJLZkY&t=1845s))
-- [ ] создать pull request из ветки `develop` в ветку ``master`` (см. [требования к pull request](https://docs.rs.school/#/pull-request-review-process?id=%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-pull-request-pr))
-    - [ ] добавить ссылку на статью на medium
-    - [ ] ссылку на видео
-    - [ ] описание фич
-    - [ ] ссылку на видео, в котором демонстрируются все реализованные фичи
+- [x] создать pull request из ветки `develop` в ветку ``master`` (см. [требования к pull request](https://docs.rs.school/#/pull-request-review-process?id=%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-pull-request-pr))
+    - [x] добавить ссылку на статью на medium
+    - [x] ссылку на видео
+    - [x] описание фич
+    - [x] ссылку на видео, в котором демонстрируются все реализованные фичи
     - [ ] ссылку на репозиторий с back-end’ом
-- [ ] сделать репозиторий публичным
+- [x] сделать репозиторий публичным
 
 ## Deadline
 
